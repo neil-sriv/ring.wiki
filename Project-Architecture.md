@@ -14,14 +14,21 @@ You can also document your architecture using [C4Model](https://c4model.com/).  
 
 ## Technologies
 
-The list of technologies we will use to build the application are as follows:
+The list of technologies we use to build the application are as follows:
 
-| Technology          | Purpose                | Version  |
-| ------------------- | ---------------------- | -------- |
-| [Java]              | [Programming Language] | [11.0.9] |
-| [Postgres]          | [Database]             | [13.1]   |
-| [Backend Framework] | [Spring Boot]          | [2.4.1]  |
-| [Frontend]          | [React]                | [17.0.1] |
+| Technology   | Purpose                         |
+| ------------ | ------------------------------- |
+| [Python]     | [Backend Programming Language]  |
+| [Postgres]   | [Database]                      |
+| [FastAPI]    | [Backend Server & Framework]    |
+| [React]      | [Frontend]                      |
+| [Vite]       | [Frontend Development Server]   |
+| [Typescript] | [Frontend Programming Language] |
+| [Nginx]      | [Reverse Proxy]                 |
+| [Celery]     | [Asynchronous Task Framework]   |
+| [Redis]      | [Celery Broker]                 |
+| [Docker]     | [Containerization Framework]    |
+| [AWS EC2]    | [Server Hosting]                |
 
 ## Non-functional Requirements
 
