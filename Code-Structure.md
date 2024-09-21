@@ -51,6 +51,7 @@ There are a number of directories that are "domain-specific" directories that al
 - `/crud`: CRUD (Create, Read, Update, Delete) is the mutation operation layer that can be utilized across the stack when working with models. This helps centralize mutation behavior in one place.
 - `/schemas`: Pydantic schema definitions.
 	- Only unlinked schemas will be defined here to avoid circular dependencies
+
 The directories are as follows:
 - `/auth`
 - `/letters`
