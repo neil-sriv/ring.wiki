@@ -1,7 +1,5 @@
 # Ring
 
-We plan to build the application using [Architecture] style. 
-
 ## Architecture Diagram
 ![image](https://github.com/user-attachments/assets/8c3ded8b-ad1b-45c5-9c61-0a7a87e982a1)
 
